@@ -1,5 +1,7 @@
 # CameraPRO
 
+[![Android CI](https://github.com/billytandi/CameraPRO/actions/workflows/android.yml/badge.svg)](https://github.com/billytandi/CameraPRO/actions/workflows/android.yml)
+
 Aplikasi kamera percobaan untuk Samsung Galaxy S21+ (SM-G996B): enumerasi kamera
 fisik/logical tersembunyi (patch cameraserver via Magisk), perekaman direct Camera2
 ke ID fisik termasuk telephoto ID 52, mode vendor Samsung (SW/SuperSteady) via
@@ -7,7 +9,7 @@ session parameter, dan mode FPS tinggi main camera.
 
 **Versi saat ini:** 0.7.4 (`versionCode 19`) · riwayat di [CHANGELOG.md](CHANGELOG.md)
 
-Repo GitHub (private): <https://github.com/billytandi/CameraPRO>
+Repo GitHub (public): <https://github.com/billytandi/CameraPRO>
 
 Status & hasil tes terakhir: lihat **[HASIL_DEKOMPOSISI_20261212.md](HASIL_DEKOMPOSISI_20261212.md)**
 dan `UPDATE_TERBARU.md` (ringkasan sesi Linux sebelumnya).
