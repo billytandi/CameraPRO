@@ -1,0 +1,38 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local machine configuration (contains an absolute SDK path)
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts and evidence (keep this repo source-only)
+*.apk
+*.aab
+*.zip
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.log
+*.trf
+*.hprof
+
+# Investigation artifacts: keep only the scripts, drop logs/screens/recordings.
+/investigation/*
+!/investigation/*.py
+!/investigation/*.sh
+
+# Release staging
+/dist/
